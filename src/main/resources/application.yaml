@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: acma-usermgmt-service
+server:
+  port: ${APP_PORT:5051}
+
+acma:
+  iam:
+    userApi: ${PROTOCOL:http}://${IAM_USER_HOST:localhost}:${IAM_USER_API_PORT:8081}/admin/realms/${IAM_REALM:acma}/users
+    groupsApi: ${PROTOCOL:http}://${IAM_USER_HOST:localhost}:${IAM_USER_API_PORT:8081}/admin/realms/${IAM_REALM:acma}/groups
+    groups:
+      property_owners: ${PROP_OWNERS_GROUP_ID:accesstoken}
+
+
+
+#Git@123Hub(github password)
